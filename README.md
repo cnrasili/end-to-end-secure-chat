@@ -72,8 +72,10 @@ Needs Visual Studio with the C++ tools, and OpenSSL and PortAudio from vcpkg.
 .\build.ps1
 ```
 
-This installs the two libraries on the first run (OpenSSL is built from source,
-so expect it to take a while) and leaves `chat_server.exe` and `chat_client.exe`
+The script finds Visual Studio with `vswhere`, takes CMake from the `PATH` or
+from Visual Studio, and vcpkg from `VCPKG_ROOT` or from Visual Studio. It
+installs the two libraries on the first run (OpenSSL is built from source, so
+expect it to take a while) and leaves `chat_server.exe` and `chat_client.exe`
 in `build\Release`.
 
 ### Linux
